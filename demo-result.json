@@ -1,0 +1,19 @@
+{
+  "merchant": "GDAOHP2RSYA57MYROJHZUJQIB6JASVUOJ7OVECLHP7QCJ3MPHRAFEM47",
+  "payer": "GBY53EENL6YASWAGEGVAOFX7PLFTW37J4H4HQSHQ2LPNB364BFQYBK4P",
+  "invoice": {
+    "id": "inv-f5e7dbf7d620",
+    "merchant": "GDAOHP2RSYA57MYROJHZUJQIB6JASVUOJ7OVECLHP7QCJ3MPHRAFEM47",
+    "amountXlm": "1.5",
+    "asset": "XLM",
+    "network": "testnet",
+    "description": "Agent task payment — demo invoice",
+    "memo": "inv-f5e7dbf7d620",
+    "createdAt": "2026-12-28T15:59:57.356Z",
+    "status": "open"
+  },
+  "txHash": "75101e109acab8d2acf32bcf9c00425b049cf500f8b094c2ccec5c33e4038a40",
+  "ledger": 6489988,
+  "settled": true,
+  "ranAt": "2026-12-28T16:00:01.673Z"
+}
